@@ -1,0 +1,14 @@
+# Imagens brutas do acervo (guarda local/institucional do MAEA)
+01_Acervo_Catalogacao/imagens-brutas/
+*.jpg
+*.jpeg
+*.png
+*.tif
+*.tiff
+
+# Configurações locais do Obsidian
+.obsidian/
+
+# Arquivos temporários de sistema operacional
+.DS_Store
+Thumbs.db
